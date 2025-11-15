@@ -1,0 +1,55 @@
+/* Page Style */
+body {
+    font-family: Arial, sans-serif;
+    background: #eef6ff;
+    padding: 20px;
+    text-align: justify;
+}
+
+/* Heading */
+h1 {
+    text-align: center;
+    color: #003366;
+    font-size: 32px;
+    text-shadow: 2px 2px 5px rgba(227, 241, 29, 0.922);
+}
+
+/* First Letter of Paragraph */
+p::first-letter {
+    font-size: 200%;
+    font-weight: bold;
+    color: #d60000;
+}
+
+/* First Line of Paragraph */
+p::first-line {
+    color: #008b3a;
+    font-style: italic;
+}
+
+/* Links Box */
+.links {
+    margin-top: 15px;
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+}
+
+/* Link Styles */
+a:link { color: rgb(140, 21, 151); }
+a:visited { color: purple; }
+a:hover { color: orange; text-decoration: underline; }
+a:focus { outline: 2px solid black; background: yellow; }
+
+/* Footer */
+footer {
+    margin-top: 30px;
+    padding: 10px;
+    text-align: center;
+;
+}
+
+.footer-text {
+    color: white;
+    font-size: 18px;
+}
